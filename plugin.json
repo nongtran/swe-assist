@@ -1,0 +1,12 @@
+{
+  "name": "swe-assist",
+  "displayName": "SWE Assist",
+  "version": "1.0.0",
+  "repository": "https://github.com/nongtran/swe-assist",
+  "description": "Software Engineering (SWE) assistance plugin bundling reusable skills for coding, system design, learning SWE, interview prep, debugging, and token-saving PDF-to-content conversion across repositories.",
+  "suggestedPrompts": [
+    "Convert the PDFs in ./context into structured content matching this repo's schema",
+    "Dry-run PDF extraction on ./pdfs and show detected chapters and token estimates",
+    "Help me design a system architecture and interview study notes from these materials"
+  ]
+}

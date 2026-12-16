@@ -1,0 +1,10 @@
+{
+  "name": "pdf-to-content-skill-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "pdfjs-dist": "^4.8.69"
+  }
+}
