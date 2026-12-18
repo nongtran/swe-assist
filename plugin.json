@@ -1,12 +1,12 @@
 {
   "name": "swe-assist",
   "displayName": "SWE Assist",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "repository": "https://github.com/nongtran/swe-assist",
-  "description": "Software Engineering (SWE) assistance plugin bundling reusable skills for coding, system design, learning SWE, interview prep, debugging, and token-saving PDF-to-content conversion across repositories.",
+  "description": "Multi-agent Software Factory (SDLC) plugin for Java Spring Boot, React, Next.js, and TypeScript with OpenAPI-first contract sync, delta specs, parallel git worktrees, and token-saving PDF-to-content conversion.",
   "suggestedPrompts": [
-    "Convert the PDFs in ./context into structured content matching this repo's schema",
-    "Dry-run PDF extraction on ./pdfs and show detected chapters and token estimates",
-    "Help me design a system architecture and interview study notes from these materials"
+    "Initialize the Software Factory in this repo and plan a new full-stack feature",
+    "Audit OpenAPI contract drift between our Spring Boot controllers and React/Next.js frontend",
+    "Convert the PDFs in ./context into structured content matching this repo's schema"
   ]
 }
